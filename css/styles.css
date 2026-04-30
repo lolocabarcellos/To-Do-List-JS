@@ -1,0 +1,125 @@
+/* Geral */
+* {
+    padding: 0;
+    margin: 0;
+    font-family: Helvetica, Arial, sans-serif;
+    Color: #333;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f0f0f0;
+    background-image: url("../img/background.jpg");
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+button {
+    background-color: #df729f;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1rem;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #c25e7d;
+}
+
+button:hover i {
+    color: #fff;
+    pointer-events: none;
+}
+
+input, select {
+    padding: 0.25rem;
+}
+
+.hide {
+    display: none;
+}
+
+/* toDo Container */
+.toDo-Container {
+   max-width: 500px;
+   margin: 3rem auto 0;
+   background-color: #fff;
+   padding: 1.5rem;
+   border-radius: 15px;
+   box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.toDo-Container header {
+    text-align: center;
+    padding: 0 1rem 1rem;
+    border-bottom: 1px solid #ccc;
+}
+
+/* toDo Form */
+#toDo-Form p,
+#edit-Form p {
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+}
+
+.form-control {
+    display: flex;
+    align-items: center;
+}
+
+.form-control input {
+   flex: 1;
+   margin-right: 0.3rem;
+}
+
+.form-control button {
+    flex-shrink: 0;
+}
+
+#cancel-edit-btn {
+    margin-top: 1rem;
+}
+
+/* toDo toolbar */
+#toolbar {
+    padding: 1rem;
+    border-bottom: 1px solid #ccc;
+    display: flex;
+}
+
+#toolbar h4 {
+    margin-bottom: .5rem;
+}
+
+#search {
+    border-rigth: 1px solid #DDD;
+    padding-right: 1rem;
+    margin-right: 1rem;width: 65%;
+    display: flex;
+    flex-direction: column;
+}
+
+#search form {
+    display: flex;
+}
+
+#search input {
+   width: 100%;
+    margin-right: 0.3rem;
+}
+
+#filter {
+    width: 35%;
+    display: flex;
+    flex-direction: column;
+}
+
+#filter select {
+    flex: 1;
+}
