@@ -123,3 +123,31 @@ input, select {
 #filter select {
     flex: 1;
 }
+
+.toDo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    border-bottom: 1px solid #eee;
+    transition: 3s;
+}
+
+.toDo h3 {
+    flex: 1;
+    font-size: 0.9rem;
+}
+
+.toDo button {
+    margin-left: 0.4rem;
+}
+
+.done {
+    background-color: #d4edda;
+}
+
+.done h3 {
+    color: #000000;
+    text-decoration: line-through;
+    font-style: italic;
+}
